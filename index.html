@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<style>
+    body {
+        text-align: center;
+        font-family: Arial;
+        background-color: #ffe6f0;
+        margin-top: 100px;
+    }
+
+    h1 {
+        color: #ff4d88;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        margin: 20px;
+        cursor: pointer;
+        position: absolute;
+    }
+
+    #yes {
+        background-color: #4CAF50;
+        color: white;
+        left: 40%;
+        top: 250px;
+    }
+
+    #no {
+        background-color: #ff4d4d;
+        color: white;
+        left: 55%;
+        top: 250px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Будешь моей девушкой? ❤️</h1>
+
+<button id="yes" onclick="alert('Я знал! ❤️')">Да</button>
+<button id="no">Нет</button>
+
+<script>
+const noButton = document.getElementById("no");
+
+noButton.addEventListener("mouseover", function() {
+    const x = Math.random() * window.innerWidth;
+    const y = Math.random() * window.innerHeight;
+    noButton.style.left = x + "px";
+    noButton.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
